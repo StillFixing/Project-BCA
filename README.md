@@ -48,8 +48,7 @@ The BCA program is a 3-year undergraduate degree consisting of 6 semesters.
 - HTML5
 - CSS3
 - JavaScript
-- Git & GitHub
-- GitHub Pages
+- Python
 
 ## 🚀 Running the Project Locally
 
